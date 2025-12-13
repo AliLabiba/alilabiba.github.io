@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Portfolio – Labiba</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ======== GLOBAL ======== */
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #fff5fa;
+        color: #333;
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: #d63384;
+      }
+
+      a {
+        color: #d63384;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* ======== NAVBAR ======== */
+      nav {
+        background: white;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #ffd3e8;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      }
+
+      nav a {
+        font-weight: bold;
+        margin-left: 20px;
+      }
+
+      /* ======== HERO ======== */
+      .hero {
+        text-align: center;
+        padding: 100px 20px 60px;
+      }
+
+      .hero h1 {
+        font-size: 44px;
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+
+      .hero p {
+        font-size: 18px;
+        color: #666;
+      }
+
+      /* ======== SECTIONS ======== */
+      .section {
+        max-width: 850px;
+        margin: auto;
+        padding: 40px 30px;
+        background: white;
+        border-radius: 16px;
+        margin-top: 40px;
+        border: 1px solid #ffd3e8;
+        box-shadow: 0 10px 25px rgba(214, 51, 132, 0.08);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .section:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 15px 35px rgba(214, 51, 132, 0.15);
+      }
+
+      ul {
+        line-height: 1.8;
+        padding-left: 0;
+        list-style: none;
+      }
+      li {
+        margin-bottom: 20px;
+        padding: 15px;
+        border-radius: 12px;
+        background: #fff7fb;
+        box-shadow: 0 6px 15px rgba(214, 51, 132, 0.05);
+      }
+
+      li a {
+        font-size: 18px;
+        font-weight: 600;
+      }
+
+      small {
+        display: block;
+        margin-top: 6px;
+        color: #555;
+      }
+
+      /* ======== FOOTER ======== */
+      footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        background: #ffe4f1;
+        border-top: 2px solid #ffc2dd;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div><strong>My Portfolio</strong></div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#extras">Extras</a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+      <h1>Hi, I'm Labiba</h1>
+      <p>Computer Science Student • Game Developer • Programmer</p>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="section" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am currently in
+        <strong>5th semester of the Computer Science Technology program</strong
+        >, also completing advanced math courses including
+        <strong>Linear Algebra, Calculus 1 and 2</strong>.
+      </p>
+
+      <p>
+        I graduated from <strong>École secondaire du Chêne-Bleu</strong> with a
+        focus on <strong>SN Math</strong> and
+        <strong>Chemistry/Physics</strong>.
+      </p>
+
+      <p>
+        I love creating apps, interactive tools, and especially building games.
+        I'm always learning, improving, and exploring new technologies.
+      </p>
+    </div>
+
+    <!-- SKILLS SECTION -->
+    <div class="section" id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>
+          <strong>Programming Languages:</strong> Java, Python, JavaScript, C#,
+          Kotlin
+        </li>
+        <li><strong>Web Development:</strong> HTML, CSS, React, Express</li>
+        <li><strong>Database:</strong> SQL</li>
+        <li><strong>Interests:</strong> Game development, app development</li>
+      </ul>
+    </div>
+
+    <!-- PROJECTS SECTION -->
+    <div class="section" id="projects">
+      <h2>My GitHub Projects</h2>
+      <p>Here are some of my public repositories:</p>
+
+      <ul>
+        <li>
+          <a href="https://github.com/AliLabiba/Danger-Dash" target="_blank">
+            Danger Dash
+          </a>
+          <br />
+          <small>
+            Final project for Programming 1 and my first complete game. A
+            fast-paced game focused on movement, obstacles, and player control,
+            representing my first real experience completing a full game.
+          </small>
+        </li>
+
+        <li>
+          <a href="https://github.com/AliLabiba/WebGame" target="_blank">
+            Genshin × Pokémon Turn-Based Game
+          </a>
+          <br />
+          <small>
+            Final project for Web Programming 1. A minimalist two-player
+            turn-based battle game inspired by Genshin Impact and Pokémon,
+            focusing on combat logic and turn management.
+          </small>
+        </li>
+
+        <li>
+          <a
+            href="https://github.com/AliLabiba/PokemonFighting"
+            target="_blank"
+          >
+            Pokémon Fighting System
+          </a>
+          <br />
+          <small>
+            Game programming assignment implementing a Pokémon-style combat
+            system, including attacks, turns, and battle flow logic.
+          </small>
+        </li>
+
+        <li>
+          <a href="https://github.com/AliLabiba/Pong" target="_blank"> Pong </a>
+          <br />
+          <small>
+            Classic Pong game created for my game programming course,
+            demonstrating core game loop logic, collision detection, and player
+            controls.
+          </small>
+        </li>
+      </ul>
+    </div>
+
+    <!-- EXTRAS SECTION -->
+    <div class="section" id="extras">
+      <h2>Volunteer Work & Extras</h2>
+
+      <h3>Dance Volunteer Experience</h3>
+      <p>
+        I volunteered in my dance community, helping younger students,
+        organizing small events, and supporting instructors. This helped me
+        develop teamwork, leadership, and patience.
+      </p>
+
+      <h3>Community Involvement</h3>
+      <p>
+        I frequently participate in school or local activities that encourage
+        collaboration, creativity, and support for others.
+      </p>
+
+      <h3>Hobbies</h3>
+      <p>
+        Outside of programming, I enjoy <strong>reading</strong> and
+        <strong>writing</strong>, which helps me think creatively and
+        communicate better.
+      </p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>© 2025 - Created by Labiba | Hosted on GitHub Pages</footer>
+  </body>
+</html>
